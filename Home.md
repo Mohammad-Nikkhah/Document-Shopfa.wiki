@@ -1,6 +1,7 @@
-Welcome to the Document-Shopfa wiki!
 
-**variabels list**
-
-`$menu_1`  -> منوی معمولا در بالای هدر استفاده میشود. <br>
-` $user_menu` -> منوی کاربر شامل ورود و خروج <br>
+**Header** <br>
+`$header_logo` متغیر لوگو هدر <br>
+`$menu_1`  منو معمولا در بالای هدر استفاده میشود. <br>
+` $user_menu`  منو کاربر شامل ورود و خروج <br>
+‍‍`$menu_2` منو اصلی هدر <br>
+`$search_box‍‍` ایجاد بخش سرچ باکس <br>
